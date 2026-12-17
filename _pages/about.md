@@ -31,4 +31,6 @@ My research focuses on hardware security, privacy-preserving machine learning, a
 
 # Teaching
 
-SIE 370 Embedded Computer System (Fall 2025 - present, University of Arizona)
+COMPENG 3780 Computer Architecture (Spring 2027 - present, University of Wisconsin Platteville)
+SIE 370 Embedded Computer Systems (2025 - 2026, University of Arizona)
+
