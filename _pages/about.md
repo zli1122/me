@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi, my name is Zhuoran Li. I am an Assistant Professor at the University of Wisconsin Platteville.  
+Hi, my name is Zhuoran Li. I am an Assistant Professor at the University of Wisconsin-Platteville.  
 My research focuses on hardware security, privacy-preserving machine learning, and cryptography.
 
 # Education
@@ -31,6 +31,7 @@ My research focuses on hardware security, privacy-preserving machine learning, a
 
 # Teaching
 
-COMPENG 3780 Computer Architecture (Spring 2027 - present, University of Wisconsin Platteville)
+COMPENG 3780 Computer Architecture (Spring 2027 - present, University of Wisconsin-Platteville)
+
 SIE 370 Embedded Computer Systems (2025 - 2026, University of Arizona)
 
