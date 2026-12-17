@@ -26,6 +26,7 @@ My research focuses on hardware security, privacy-preserving machine learning, a
 
 # Collaborated Publications
 ![ICLR 26](https://img.shields.io/badge/ICLR-27-blue) Y. Cai, **Z. Li**, X. Shen, H. Wu, C. Xin, “DegreeSpar: Structured Degree Sparsity for Efficient Secure Transformer Inference,” _International Conference on Learning Representations_, 2027.
+
 ![Euro S&P 26](https://img.shields.io/badge/EuroS&P-26-blue) Y. Cai, **Z. Li**, Y. Feng, Q. Zhang, H. Wu, D. Zhao, C. Xin, “SecDTD: Dynamic Token Drop for Secure Transformers Inference,” _European Symposium on Security and Privacy_, 2026.
 
 # Teaching
